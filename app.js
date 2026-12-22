@@ -67,9 +67,9 @@ document.addEventListener('DOMContentLoaded', () => {
       kettleLbl: "Накипь в чайнике за 30 дней:",
       sliderLabel: "Передвиньте ползунок жёсткости:",
       btnPurifyDemo: "Очистить через ABYROY →",
-      ppmScale1: "10–50 ppm · Эталон RO",
-      ppmScale2: "120–200 ppm · Бутыли",
-      ppmScale3: "350–600 ppm · Кран Актау",
+      ppmScale1: "10–50 ppm<br>Эталон RO",
+      ppmScale2: "120–200 ppm<br>Бутыли",
+      ppmScale3: "350–600 ppm<br>Кран Актау",
       tapWaterTitle: "Из крана в Актау",
       tap1: "Белый известковый налёт на чайнике уже через 2 дня",
       tap2: "Хлорный привкус и технический запах старых труб",
@@ -320,9 +320,9 @@ document.addEventListener('DOMContentLoaded', () => {
       kettleLbl: "30 күнде шәйнектегі қақ:",
       sliderLabel: "Су кермектігін жылжытыңыз:",
       btnPurifyDemo: "ABYROY арқылы тазарту →",
-      ppmScale1: "10–50 ppm · Мінсіз RO",
-      ppmScale2: "120–200 ppm · Бөтелке",
-      ppmScale3: "350–600 ppm · Ақтау краны",
+      ppmScale1: "10–50 ppm<br>Мінсіз RO",
+      ppmScale2: "120–200 ppm<br>Бөтелке",
+      ppmScale3: "350–600 ppm<br>Ақтау краны",
       tapWaterTitle: "Ақтаудағы кран суы",
       tap1: "2 күннің ішінде шәйнекте ақ қақ жиналады",
       tap2: "Хлор дәмі мен ескі құбырлардың жағымсыз иісі",
@@ -654,6 +654,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     header?.classList.toggle('scrolled', scrollY > 36);
     btnScrollTop?.classList.toggle('visible', scrollY > 420);
+    document.body.classList.toggle('past-hero', scrollY > 260);
 
     let currentSectionId = '';
     const offset = scrollY + 200;
@@ -682,9 +683,22 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+  }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+
+  function revealVisibleOrAbove() {
+    const viewBottom = window.innerHeight + 80;
+    document.querySelectorAll('.reveal:not(.in-view)').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= viewBottom) {
+        el.classList.add('in-view');
+        revealObserver.unobserve(el);
+      }
+    });
+  }
 
   document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+  window.addEventListener('scroll', revealVisibleOrAbove, { passive: true });
+  revealVisibleOrAbove();
 
   const counterObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -713,7 +727,7 @@ document.addEventListener('DOMContentLoaded', () => {
       requestAnimationFrame(tick);
       counterObserver.unobserve(el);
     });
-  }, { threshold: 0.4 });
+  }, { threshold: 0.25 });
 
   document.querySelectorAll('.stat-num[data-count]').forEach(el => counterObserver.observe(el));
 
@@ -722,6 +736,7 @@ document.addEventListener('DOMContentLoaded', () => {
      ========================================================================== */
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mobileDrawer = document.getElementById('mobileDrawer');
+  const mobileDrawerClose = document.getElementById('mobileDrawerClose');
 
   function toggleMobileMenu(forceClose) {
     const isOpen = mobileDrawer?.classList.contains('open');
@@ -742,6 +757,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   mobileMenuBtn?.addEventListener('click', () => toggleMobileMenu());
+  mobileDrawerClose?.addEventListener('click', () => toggleMobileMenu(true));
   mobileDrawer?.addEventListener('click', (e) => {
     if (e.target === mobileDrawer) toggleMobileMenu(true);
   });
@@ -1250,7 +1266,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const activeTab = document.querySelector('.catalog-tab-btn.active');
     if (!activeTab || !tabGlider) return;
     tabGlider.style.width = activeTab.offsetWidth + 'px';
-    tabGlider.style.transform = `translateX(${activeTab.offsetLeft - 5}px)`;
+    tabGlider.style.height = activeTab.offsetHeight + 'px';
+    tabGlider.style.transform = `translate3d(${activeTab.offsetLeft}px, ${activeTab.offsetTop}px, 0)`;
   }
 
   tabBtns.forEach(btn => {
