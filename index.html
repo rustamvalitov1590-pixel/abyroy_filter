@@ -28,23 +28,6 @@
     <div class="scroll-progress-bar" id="scrollProgress"></div>
   </div>
 
-  <!-- Quiet Editorial Utility Strip -->
-  <aside class="utility-strip" aria-label="Статус выезда мастеров">
-    <div class="container utility-inner">
-      <div class="utility-live">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span id="liveMasterSlot" data-i18n="utilitySlot">Актау · Сегодня свободны 2 окна на бесплатный выезд и TDS-анализ воды</span>
-      </div>
-      <div class="utility-right">
-        <span class="utility-addr" data-i18n="utilityAddr">15 мкр, ЖК «Оазис» · 09:00–20:00</span>
-        <a href="https://wa.me/77029797232?text=Здравствуйте!%20Хочу%20записаться%20на%20бесплатный%20TDS-тест%20воды%20в%20Актау" target="_blank" rel="noopener" class="utility-link">
-          <span data-i18n="claimDiscount">Записаться в WhatsApp</span>
-          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-        </a>
-      </div>
-    </div>
-  </aside>
-
   <!-- Navigation Header -->
   <header class="site-header" id="header">
     <div class="container header-container">
@@ -58,7 +41,7 @@
         </span>
         <span class="logo-text">
           <span class="logo-title">ABYROY<span class="logo-accent">FILTER</span></span>
-          <span class="logo-tagline" data-i18n="companyTagline">Актау · Инженерия чистой воды</span>
+          <span class="logo-tagline" data-i18n="companyTagline">Актау · Фильтры для воды</span>
         </span>
       </a>
 
@@ -90,7 +73,7 @@
           </span>
           <span class="phone-info">
             <span class="phone-number">+7 (702) 979-72-32</span>
-            <span class="phone-status" data-i18n="onlineNow">Отвечаем за 2 минуты</span>
+            <span class="phone-status" data-i18n="onlineNow">Ежедневно 09:00–20:00</span>
           </span>
         </a>
 
@@ -106,7 +89,10 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer-inner">
       <div class="mobile-drawer-meta">
-        <span class="mono-label">AKTAU · 43.65° N, 51.17° E</span>
+        <div class="drawer-brand-block">
+          <span class="logo-title">ABYROY<span class="logo-accent">FILTER</span></span>
+          <span class="drawer-brand-sub" data-i18n="drawerAddr">Актау, 15 мкр, ЖК «Оазис»</span>
+        </div>
         <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Закрыть меню" type="button">✕</button>
       </div>
       <ul class="mobile-nav-list">
@@ -146,7 +132,7 @@
         <div class="hero-copy">
           <div class="hero-eyebrow reveal">
             <span class="eyebrow-line" aria-hidden="true"></span>
-            <span class="mono-label" data-i18n="heroBadge">АКТАУ · ТУРЕЦКИЕ КОМПЛЕКТУЮЩИЕ · ГАРАНТИЯ 5 ЛЕТ</span>
+            <span class="eyebrow-text" data-i18n="heroBadge">Актау и Мангистау · Турецкие комплектующие · Гарантия 5 лет</span>
           </div>
 
           <h1 class="hero-title reveal reveal-d1" data-i18n="heroTitle">
@@ -179,25 +165,13 @@
             </button>
           </div>
 
-          <!-- Quiet Editorial Guarantee Strip -->
-          <dl class="hero-ledger reveal reveal-d3">
-            <div class="ledger-item">
-              <dt>01</dt>
-              <dd data-i18n="feat1">Гарантия 5 лет</dd>
-            </div>
-            <div class="ledger-item">
-              <dt>02</dt>
-              <dd data-i18n="feat2">Сервис до 15 лет</dd>
-            </div>
-            <div class="ledger-item">
-              <dt>03</dt>
-              <dd data-i18n="feat3">Монтаж за 45 минут</dd>
-            </div>
-            <div class="ledger-item">
-              <dt>04</dt>
-              <dd data-i18n="feat4">Бесплатная доставка по Актау</dd>
-            </div>
-          </dl>
+          <!-- Quiet Guarantee Strip -->
+          <ul class="hero-ledger reveal reveal-d3">
+            <li data-i18n="feat1">Гарантия 5 лет</li>
+            <li data-i18n="feat2">Сервис до 15 лет</li>
+            <li data-i18n="feat3">Монтаж за 45 минут</li>
+            <li data-i18n="feat4">Бесплатная доставка по Актау</li>
+          </ul>
         </div>
 
         <!-- Editorial Framed Hero Photograph -->
@@ -274,7 +248,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagWaterTest">01 / ЛАБОРАТОРИЯ ВОДЫ АКТАУ</span>
+            <span class="mono-eyebrow" data-i18n="tagWaterTest">Качество воды в Актау</span>
             <h2 class="section-title" data-i18n="titleTds">Какую воду вы наливаете <em class="serif-em">в чайник</em> каждый день?</h2>
           </div>
           <p class="section-lead" data-i18n="descTds">
@@ -314,7 +288,7 @@
           <!-- Interactive Canvas Water Glass Simulation -->
           <div class="lab-vessel-panel">
             <div class="vessel-header">
-              <span class="mono-tag" data-i18n="liveSimTag">LIVE СИМУЛЯЦИЯ ПРОБЫ</span>
+              <span class="vessel-title" data-i18n="liveSimTag">Проба воды в стакане</span>
               <span class="vessel-ph" id="labPhReadout">pH 8.3</span>
             </div>
             <div class="canvas-wrap">
@@ -335,7 +309,7 @@
           <div class="lab-instrument-panel">
             <div class="tds-device">
               <div class="device-top">
-                <span class="device-brand">TDS-METRIC · AKTAU LAB</span>
+                <span class="device-brand" data-i18n="tdsDeviceLabel">Тестер жёсткости воды (TDS)</span>
                 <span class="device-led" id="tdsDeviceLed"></span>
               </div>
               <div class="device-screen">
@@ -416,7 +390,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagCatalog">02 / МОДЕЛЬНЫЙ РЯД</span>
+            <span class="mono-eyebrow" data-i18n="tagCatalog">Модельный ряд</span>
             <h2 class="section-title" data-i18n="titleCatalog">Системы с турецкими <em class="serif-em">комплектующими</em></h2>
           </div>
           <p class="section-lead" data-i18n="descCatalog">
@@ -637,7 +611,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagTech">03 / АНАТОМИЯ ОЧИСТКИ</span>
+            <span class="mono-eyebrow" data-i18n="tagTech">Как работает очистка</span>
             <h2 class="section-title" data-i18n="titleTech">Как 480 ppm превращаются <em class="serif-em">в 18 ppm</em> за 6 ступеней</h2>
           </div>
           <p class="section-lead" data-i18n="descTech">
@@ -716,7 +690,7 @@
             <img src="assets/cartridges.jpg" alt="Оригинальные сменные картриджи Abyroy Filter" class="tech-img" decoding="async">
           </div>
           <div class="tech-content">
-            <span class="mono-label" data-i18n="safeMaterialsEyebrow">СЕРТИФИКАЦИЯ И МАТЕРИАЛЫ</span>
+            <span class="mono-label" data-i18n="safeMaterialsEyebrow">Сертификация и материалы</span>
             <h3 data-i18n="safeMaterialsTitle">Первичный пищевой пластик без BPA и защита от гидроударов</h3>
             <p data-i18n="safeMaterialsDesc">
               Все колбы Abyroy отливаются из первичного пищевого полипропилена без бисфенола-А. Быстросъёмные фитинги John Guest с двойным уплотнением держат перепады давления в домах Актау без риска протечки.
@@ -738,7 +712,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagCalc">04 / КАЛЬКУЛЯТОР ВЫГОДЫ</span>
+            <span class="mono-eyebrow" data-i18n="tagCalc">Расчёт выгоды</span>
             <h2 class="section-title" data-i18n="titleCalc">Сколько денег и <em class="serif-em">тонн воды</em> вы сэкономите за год</h2>
           </div>
           <p class="section-lead" data-i18n="descCalc">
@@ -850,7 +824,7 @@
           <!-- Right: Dark Editorial Financial Dossier -->
           <div class="calc-result-box" id="calcResultBox">
             <div class="result-top">
-              <span class="res-badge" data-i18n="resBadge">РЕКОМЕНДОВАННАЯ СИСТЕМА</span>
+              <span class="res-badge" data-i18n="resBadge">Рекомендованная система</span>
               <h3 class="res-model" id="recommendedModel">Abyroy Premium Mineral 6</h3>
             </div>
 
@@ -920,7 +894,7 @@
           </div>
 
           <div class="service-info reveal reveal-d1">
-            <span class="mono-eyebrow" data-i18n="tagService">05 / ЗАБОТА ПОСЛЕ УСТАНОВКИ</span>
+            <span class="mono-eyebrow" data-i18n="tagService">Сервис после установки</span>
             <h2 class="section-title" data-i18n="titleService">Мы помним о замене картриджей <em class="serif-em">за вас</em></h2>
             <p class="section-lead" data-i18n="descService">
               Вам не нужно держать даты в голове. Мы ведём личную сервисную карточку каждого дома в Актау и заранее звоним, когда подходит срок профилактики.
@@ -967,7 +941,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagWhy">06 / ПРИНЦИПЫ РАБОТЫ</span>
+            <span class="mono-eyebrow" data-i18n="tagWhy">Почему нам доверяют</span>
             <h2 class="section-title" data-i18n="titleWhy">Почему Актау доверяет <em class="serif-em">Abyroy Filter</em></h2>
           </div>
           <p class="section-lead" data-i18n="whyLead">Без скрытых доплат, дешёвых аналогов и пропавших после продажи номеров. Всё честно и прозрачно.</p>
@@ -1013,7 +987,7 @@
       <div class="container">
         <div class="section-head-split reveal">
           <div>
-            <span class="mono-eyebrow" data-i18n="tagReviews">07 / ОТЗЫВЫ ЖИТЕЛЕЙ АКТАУ</span>
+            <span class="mono-eyebrow" data-i18n="tagReviews">Отзывы жителей Актау</span>
             <h2 class="section-title" data-i18n="titleReviews">Истории семей, которые забыли <em class="serif-em">о накипи</em></h2>
           </div>
           <p class="section-lead" data-i18n="descReviews">
@@ -1076,7 +1050,7 @@
 
         <div class="instagram-proof-box reveal">
           <div class="ig-copy">
-            <span class="mono-label">INSTAGRAM · @ABYROY_FILTER_COMPANY</span>
+            <span class="section-kicker" data-i18n="igFollowTitle">Наш Instagram</span>
             <p data-i18n="igFollowSub">Живые видео реальных установок в Актау, замеры TDS-метром и отзывы наших клиентов без фильтров.</p>
           </div>
           <a href="https://www.instagram.com/abyroy_filter_company" target="_blank" rel="noopener" class="btn btn-outline-dark">
@@ -1091,7 +1065,7 @@
     <section class="section section-faq">
       <div class="container faq-layout">
         <div class="faq-aside reveal">
-          <span class="mono-eyebrow" data-i18n="tagFaq">08 / ВОПРОСЫ И ОТВЕТЫ</span>
+          <span class="mono-eyebrow" data-i18n="tagFaq">Вопросы и ответы</span>
           <h2 class="section-title" data-i18n="titleFaq">Частые <em class="serif-em">вопросы</em> перед установкой</h2>
           <p class="section-lead" data-i18n="faqLead">Если вашего вопроса нет в списке — напишите нам в WhatsApp, инженер ответит за пару минут.</p>
           <a href="https://wa.me/77029797232?text=Здравствуйте!%20У%20меня%20есть%20вопрос%20по%20фильтру%20для%20воды" target="_blank" rel="noopener" class="btn btn-ghost">
@@ -1158,7 +1132,7 @@
       <div class="container">
         <div class="contacts-wrapper">
           <div class="contacts-info reveal">
-            <span class="mono-eyebrow" data-i18n="tagContacts">09 / ШОУРУМ И ЗАЯВКА</span>
+            <span class="mono-eyebrow" data-i18n="tagContacts">Магазин и заявка</span>
             <h2 class="section-title" data-i18n="titleContacts">Приезжайте попробовать воду <em class="serif-em">лично</em></h2>
             <p class="section-lead" data-i18n="descContacts">
               Угостим очищенной водой, покажем системы в разрезе, сравним модели и подберём решение под вашу кухню.
@@ -1208,7 +1182,7 @@
           <!-- Consultation Form Card -->
           <div class="contacts-card-interactive reveal reveal-d1">
             <div class="fast-order-box">
-              <span class="mono-label" data-i18n="fastFormTag">БЫСТРАЯ СВЯЗЬ</span>
+              <span class="mono-label" data-i18n="fastFormTag">Онлайн-заявка</span>
               <h3 data-i18n="fastFormTitle">Оставьте заявку онлайн</h3>
               <p data-i18n="fastFormDesc">Мастер перезвонит в течение 10 минут, ответит на вопросы и закрепит за вами скидку 10%.</p>
 
@@ -1256,7 +1230,7 @@
       <div class="footer-col col-brand">
         <div class="footer-logo">
           <span class="logo-title">ABYROY<span class="logo-accent">FILTER</span></span>
-          <span class="mono-label">AKTAU · MANGYSTAU</span>
+          <span class="footer-region" data-i18n="footerRegion">Актау и Мангистау</span>
         </div>
         <p class="footer-desc" data-i18n="footerDesc">
           Официальная дистрибуция, установка и сервисное обслуживание бытовых и коммерческих систем фильтрации воды в Актау и Мангистауской области.
@@ -1343,7 +1317,7 @@
     <div class="modal-window">
       <button class="modal-close" aria-label="Закрыть окно" type="button">✕</button>
       <div class="modal-header">
-        <span class="mono-label">БЕСПЛАТНЫЙ ЗАМЕР · АКТАУ</span>
+        <span class="modal-kicker" data-i18n="mTestKicker">Бесплатный выезд по Актау</span>
         <h3 class="modal-title" id="tdsModalHeading" data-i18n="mTestTitle">Бесплатный TDS-анализ воды у вас дома</h3>
         <p class="modal-subtitle" data-i18n="mTestSub">Мастер приедет с калиброванным тестером, замерит жёсткость воды и ответит на вопросы без обязательств.</p>
       </div>
@@ -1373,7 +1347,7 @@
     <div class="modal-window">
       <button class="modal-close" aria-label="Закрыть окно" type="button">✕</button>
       <div class="modal-header">
-        <span class="mono-label">ОФОРМЛЕНИЕ ЗАКАЗА</span>
+        <span class="modal-kicker" data-i18n="mOrderKicker">Оформление заказа</span>
         <h3 class="modal-title" id="orderModalTitle">Заказ фильтра</h3>
         <p class="modal-subtitle" id="orderModalPrice">Стоимость с бесплатной установкой в Актау</p>
       </div>
@@ -1412,7 +1386,7 @@
     <div class="modal-window">
       <button class="modal-close" aria-label="Закрыть окно" type="button">✕</button>
       <div class="modal-header">
-        <span class="mono-label">СЕРВИСНАЯ СЛУЖБА · АКТАУ</span>
+        <span class="modal-kicker" data-i18n="mServiceKicker">Сервисная служба в Актау</span>
         <h3 class="modal-title" id="serviceModalHeading" data-i18n="mServiceTitle">Вызов мастера на сервис и замену картриджей</h3>
         <p class="modal-subtitle" data-i18n="mServiceSub">Оригинальные картриджи всегда в наличии на складе в 15 мкр для любых систем осмоса.</p>
       </div>

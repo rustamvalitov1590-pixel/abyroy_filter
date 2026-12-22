@@ -21,11 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
      ========================================================================== */
   const translations = {
     ru: {
-      utilitySlot: "Актау · Сегодня свободны 2 окна на бесплатный выезд и TDS-анализ воды",
-      utilitySlotEvening: "Актау · Принимаем заявки на завтра с 09:00 — бесплатный TDS-анализ воды",
-      utilityAddr: "15 мкр, ЖК «Оазис» · 09:00–20:00",
-      claimDiscount: "Записаться в WhatsApp",
-      companyTagline: "Актау · Инженерия чистой воды",
+      companyTagline: "Актау · Фильтры для воды",
+      drawerAddr: "Актау, 15 мкр, ЖК «Оазис»",
       navTds: "Вода в Актау",
       navCatalog: "Каталог",
       navAbout: "6 ступеней",
@@ -33,10 +30,10 @@ document.addEventListener('DOMContentLoaded', () => {
       navService: "Сервис",
       navReviews: "Отзывы",
       navContacts: "Контакты",
-      onlineNow: "Отвечаем за 2 минуты",
+      onlineNow: "Ежедневно 09:00–20:00",
       selectLanguage: "Язык / Тіл:",
       writeWhatsApp: "Написать в WhatsApp",
-      heroBadge: "АКТАУ · ТУРЕЦКИЕ КОМПЛЕКТУЮЩИЕ · ГАРАНТИЯ 5 ЛЕТ",
+      heroBadge: "Актау и Мангистау · Турецкие комплектующие · Гарантия 5 лет",
       heroTitle: "Живая чистая вода из вашего крана — <em class=\"serif-em\">без накипи и тяжёлых бутылей</em>",
       heroSubtitle: "Устанавливаем 6-ступенчатые системы обратного осмоса с минерализацией, адаптированные под воду Мангистау. Чайник остаётся зеркально чистым, а вода на вкус как мягкий родник.",
       kaspiZero: "Рассрочка 0-0-12 и Kaspi Red",
@@ -54,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
       statWarranty: "Официальной заводской гарантии с печатью",
       statService: "Непрерывной сервисной поддержки и склада",
       statTest: "Выезд мастера, замер воды и установка",
-      tagWaterTest: "01 / ЛАБОРАТОРИЯ ВОДЫ АКТАУ",
+      tagWaterTest: "Качество воды в Актау",
       titleTds: "Какую воду вы наливаете <em class=\"serif-em\">в чайник</em> каждый день?",
       descTds: "Из-за опреснения и износа магистральных труб водопроводная вода в Актау содержит избыточные соли жёсткости, хлор и ржавчину. Выберите свой микрорайон или передвиньте ползунок — посмотрите, что меняется в стакане.",
       districtPrompt: "Выберите источник или микрорайон:",
@@ -63,7 +60,8 @@ document.addEventListener('DOMContentLoaded', () => {
       dist3: "Приморский / Акшукур",
       dist4: "Бутыль 19 л",
       dist5: "После ABYROY",
-      liveSimTag: "LIVE СИМУЛЯЦИЯ ПРОБЫ",
+      liveSimTag: "Проба воды в стакане",
+      tdsDeviceLabel: "Тестер жёсткости воды (TDS)",
       kettleLbl: "Накипь в чайнике за 30 дней:",
       sliderLabel: "Передвиньте ползунок жёсткости:",
       btnPurifyDemo: "Очистить через ABYROY →",
@@ -81,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
       calloutTitle: "Узнайте точный TDS именно вашей воды — бесплатно",
       calloutDesc: "Мастер приедет с калиброванным тестером в любой микрорайон Актау, сделает замер при вас и ответит на вопросы без навязывания.",
       btnBookTest: "Заказать бесплатный замер",
-      tagCatalog: "02 / МОДЕЛЬНЫЙ РЯД",
+      tagCatalog: "Модельный ряд",
       titleCatalog: "Системы с турецкими <em class=\"serif-em\">комплектующими</em>",
       descCatalog: "Каждая установка собрана с учётом актауской воды: усиленные пищевые колбы держат гидроудары, а мембраны задерживают 99.8% примесей.",
       tabAll: "Все модели",
@@ -122,16 +120,16 @@ document.addEventListener('DOMContentLoaded', () => {
       btnGetConsult: "Получить расчёт",
       giftNoteTitle: "В стоимость уже входит полный комплект под ключ:",
       giftNoteDesc: "хромированный кран на мойку, накопительный бак, оригинальные турецкие картриджи, фитинги John Guest и аккуратная установка мастером по Актау.",
-      tagTech: "03 / АНАТОМИЯ ОЧИСТКИ",
+      tagTech: "Как работает очистка",
       titleTech: "Как 480 ppm превращаются <em class=\"serif-em\">в 18 ppm</em> за 6 ступеней",
       descTech: "Нажимайте на ступени ниже, чтобы проследить путь капли воды: от ржавой магистральной трубы до мягкого родникового вкуса в вашем стакане.",
       stagePrev: "Назад",
       stageNext: "Следующая ступень",
       inspPpmLabel: "Показатель на выходе",
-      safeMaterialsEyebrow: "СЕРТИФИКАЦИЯ И МАТЕРИАЛЫ",
+      safeMaterialsEyebrow: "Сертификация и материалы",
       safeMaterialsTitle: "Первичный пищевой пластик без BPA и защита от гидроударов",
       safeMaterialsDesc: "Все колбы Abyroy отливаются из первичного пищевого полипропилена без бисфенола-А. Быстросъёмные фитинги John Guest с двойным уплотнением держат перепады давления в домах Актау без риска протечки.",
-      tagCalc: "04 / КАЛЬКУЛЯТОР ВЫГОДЫ",
+      tagCalc: "Расчёт выгоды",
       titleCalc: "Сколько денег и <em class=\"serif-em\">тонн воды</em> вы сэкономите за год",
       descCalc: "Ответьте на 3 коротких вопроса — мы подберём оптимальную модель и честно покажем окупаемость по сравнению с 19-литровыми бутылями в Актау.",
       q1Title: "Где планируете установить фильтр?",
@@ -155,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tickMin: "2 шт (мин)",
       tickMid: "15 шт",
       tickMax: "30 шт (макс)",
-      resBadge: "РЕКОМЕНДОВАННАЯ СИСТЕМА",
+      resBadge: "Рекомендованная система",
       yearlySavingsTitle: "Чистая экономия за первый год",
       savingsFormula: "На привозную воду уходит около <span id=\"currentSpent\">144 000 ₸</span> в год. Фильтр окупается за <span id=\"paybackMonths\">6.5 мес.</span>, а дальше литр чистой воды стоит копейки.",
       cbBottles: "Привозные бутыли (1 год)",
@@ -165,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
       perk3: "Бесплатная доставка и монтаж в Актау за 45 минут",
       perk4: "Скидка 10% при оформлении заявки сегодня",
       btnClaimDiscount: "Зафиксировать скидку 10% и заказать",
-      tagService: "05 / ЗАБОТА ПОСЛЕ УСТАНОВКИ",
+      tagService: "Сервис после установки",
       titleService: "Мы помним о замене картриджей <em class=\"serif-em\">за вас</em>",
       descService: "Вам не нужно держать даты в голове. Мы ведём личную сервисную карточку каждого дома в Актау и заранее звоним, когда подходит срок профилактики.",
       masterQuote: "«Приезжаем в бахилах, замеряем TDS при вас до и после установки, оставляем кухню чище, чем была.»",
@@ -178,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
       s3Title: "Бесплатная санитарная промывка колб",
       s3Desc: "При каждой замене картриджей мастер дезинфицирует колбы и проверяет давление в баке.",
       btnOrderService: "Вызвать мастера на сервис / замену картриджей",
-      tagWhy: "06 / ПРИНЦИПЫ РАБОТЫ",
+      tagWhy: "Почему нам доверяют",
       titleWhy: "Почему Актау доверяет <em class=\"serif-em\">Abyroy Filter</em>",
       whyLead: "Без скрытых доплат, дешёвых аналогов и пропавших после продажи номеров. Всё честно и прозрачно.",
       why1Title: "5 лет официальной гарантии",
@@ -193,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
       why5Desc: "Замеряем воду из крана до монтажа и сразу после, чтобы вы своими глазами увидели цифры.",
       why6Title: "Живой офис и склад в 15 мкр",
       why6Desc: "Все оригинальные картриджи, мембраны и запчасти всегда в наличии в ЖК «Оазис».",
-      tagReviews: "07 / ОТЗЫВЫ ЖИТЕЛЕЙ АКТАУ",
+      tagReviews: "Отзывы жителей Актау",
       titleReviews: "Истории семей, которые забыли <em class=\"serif-em\">о накипи</em>",
       descReviews: "Более 4 800 квартир и домов по всему Мангистау уже перешли на собственную чистую воду.",
       rev1Loc: "г. Актау · 14 мкр",
@@ -205,8 +203,9 @@ document.addEventListener('DOMContentLoaded', () => {
       rev3Loc: "Актау · ЖК Green Park",
       rev3: "«Заказал smart-систему в закрытом корпусе. Выглядит аккуратно, на дисплее сразу показывает чистоту воды. При установке мастер замерил воду из крана — было 470 ppm, а после фильтра стало 16 ppm. Разница колоссальная.»",
       rev3Tag: "Abyroy Smart Digital 7 Box",
+      igFollowTitle: "Наш Instagram",
       igFollowSub: "Живые видео реальных установок в Актау, замеры TDS-метром и отзывы наших клиентов без фильтров.",
-      tagFaq: "08 / ВОПРОСЫ И ОТВЕТЫ",
+      tagFaq: "Вопросы и ответы",
       titleFaq: "Частые <em class=\"serif-em\">вопросы</em> перед установкой",
       faqLead: "Если вашего вопроса нет в списке — напишите нам в WhatsApp, инженер ответит за пару минут.",
       faqAskBtn: "Задать вопрос инженеру",
@@ -220,7 +219,7 @@ document.addEventListener('DOMContentLoaded', () => {
       faq4A: "Очень просто: после установки и проверки воды мастер выставляет счёт в мобильном приложении Kaspi (Kaspi QR или удалённо). Вы выбираете 3, 6 или 12 месяцев без первого взноса и переплат.",
       faq5Q: "Не вымывает ли обратный осмос все полезные минералы?",
       faq5A: "Мембрана действительно очищает воду до молекулярного уровня. Поэтому в системы Abyroy установлен шестой блок — био-минерализатор, который насыщает воду физиологически нужными ионами кальция, магния и калия.",
-      tagContacts: "09 / ШОУРУМ И ЗАЯВКА",
+      tagContacts: "Магазин и заявка",
       titleContacts: "Приезжайте попробовать воду <em class=\"serif-em\">лично</em>",
       descContacts: "Угостим очищенной водой, покажем системы в разрезе, сравним модели и подберём решение под вашу кухню.",
       addrLabel: "Адрес шоурума",
@@ -233,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
       chipSales: "Отдел продаж",
       chatWhatsApp: "Написать в WhatsApp",
       btnRoute: "Открыть маршрут в 2GIS",
-      fastFormTag: "БЫСТРАЯ СВЯЗЬ",
+      fastFormTag: "Онлайн-заявка",
       fastFormTitle: "Оставьте заявку онлайн",
       fastFormDesc: "Мастер перезвонит в течение 10 минут, ответит на вопросы и закрепит за вами скидку 10%.",
       labelName: "Ваше имя",
@@ -244,6 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
       successTitle: "Заявка успешно отправлена",
       successDesc: "Спасибо! Наш специалист уже готовится набрать ваш номер. Можно также сразу открыть чат в WhatsApp.",
       openWhatsApp: "Открыть WhatsApp",
+      footerRegion: "Актау и Мангистау",
       footerDesc: "Официальная дистрибуция, установка и сервисное обслуживание бытовых и коммерческих систем фильтрации воды в Актау и Мангистауской области.",
       fNavTitle: "Разделы",
       fModelsTitle: "Системы очистки",
@@ -253,11 +253,14 @@ document.addEventListener('DOMContentLoaded', () => {
       footerHours: "Ежедневно 09:00 — 20:00",
       footerCopy: "© 2026 Abyroy Filter Company (Абырой фильтр Актау). Все права защищены.",
       footerCredit: "Чистая вода в домах Актау и Мангистау",
+      mTestKicker: "Бесплатный выезд по Актау",
       mTestTitle: "Бесплатный TDS-анализ воды у вас дома",
       mTestSub: "Мастер приедет с калиброванным тестером, замерит жёсткость воды и ответит на вопросы без обязательств.",
       btnSubmitTest: "Записаться на бесплатный выезд",
+      mOrderKicker: "Оформление заказа",
       labelPayment: "Способ оплаты",
       btnConfirmOrder: "Подтвердить заказ",
+      mServiceKicker: "Сервисная служба в Актау",
       mServiceTitle: "Вызов мастера на сервис и замену картриджей",
       mServiceSub: "Оригинальные картриджи всегда в наличии на складе в 15 мкр для любых систем осмоса.",
       labelServiceType: "Что необходимо сделать?",
@@ -274,11 +277,8 @@ document.addEventListener('DOMContentLoaded', () => {
       optSrv4: "Демонтаж и перенос фильтра на новую квартиру"
     },
     kz: {
-      utilitySlot: "Ақтау · Бүгін шебердің тегін келуіне және TDS-талдауға 2 бос уақыт бар",
-      utilitySlotEvening: "Ақтау · Ертең 09:00-ден бастап тегін TDS-тексеруге өтінім қабылдаймыз",
-      utilityAddr: "15 мкр, «Оазис» ТК · 09:00–20:00",
-      claimDiscount: "WhatsApp арқылы жазылу",
-      companyTagline: "Ақтау · Таза су инженериясы",
+      companyTagline: "Ақтау · Су сүзгілері",
+      drawerAddr: "Ақтау, 15 мкр, «Оазис» ТК",
       navTds: "Ақтау суы",
       navCatalog: "Каталог",
       navAbout: "6 саты",
@@ -286,10 +286,10 @@ document.addEventListener('DOMContentLoaded', () => {
       navService: "Қызмет",
       navReviews: "Пікірлер",
       navContacts: "Байланыс",
-      onlineNow: "2 минутта жауап береміз",
+      onlineNow: "Күн сайын 09:00–20:00",
       selectLanguage: "Тілді таңдаңыз:",
       writeWhatsApp: "WhatsApp-қа жазу",
-      heroBadge: "АҚТАУ · ТҮРКИЯ БӨЛШЕКТЕРІ · 5 ЖЫЛ КЕПІЛДІК",
+      heroBadge: "Ақтау мен Маңғыстау · Түркия бөлшектері · 5 жыл кепілдік",
       heroTitle: "Үйіңіздегі краннан тірі таза су — <em class=\"serif-em\">қақсыз және ауыр бөтелкесіз</em>",
       heroSubtitle: "Маңғыстау суына арнайы бейімделген 6 сатылы минералдандырғышы бар кері осмос жүйелерін орнатамыз. Шәйнегіңіз айнадай таза, ал суыңыз бұлақтай жұмсақ болады.",
       kaspiZero: "Kaspi Бөліп төлеу 0-0-12 және Red",
@@ -307,7 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
       statWarranty: "Мөрі бар ресми зауыттық кепілдік",
       statService: "Үздіксіз сервистік қолдау және қойма",
       statTest: "Шебердің келуі, су өлшеу және орнату",
-      tagWaterTest: "01 / АҚТАУ СУ ЗЕРТХАНАСЫ",
+      tagWaterTest: "Ақтаудағы су сапасы",
       titleTds: "Күн сайын <em class=\"serif-em\">шәйнекке</em> қандай су құйып жүрсіз?",
       descTds: "Тұщыту ерекшелігі мен ескі құбырлар салдарынан Ақтау суында тұз, хлор және тот көп. Ықшамауданыңызды таңдаңыз немесе жүгірткіні жылжытып айырмашылықты көріңіз.",
       districtPrompt: "Су көзін немесе ықшамауданды таңдаңыз:",
@@ -316,7 +316,8 @@ document.addEventListener('DOMContentLoaded', () => {
       dist3: "Приморский / Ақшұқыр",
       dist4: "19 л бөтелке",
       dist5: "ABYROY кейін",
-      liveSimTag: "LIVE СУ СЫНАМАСЫ",
+      liveSimTag: "Стақандағы су сынамасы",
+      tdsDeviceLabel: "Су кермектігін өлшегіш (TDS)",
       kettleLbl: "30 күнде шәйнектегі қақ:",
       sliderLabel: "Су кермектігін жылжытыңыз:",
       btnPurifyDemo: "ABYROY арқылы тазарту →",
@@ -334,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
       calloutTitle: "Үйіңіздегі судың нақты TDS көрсеткішін тегін біліңіз",
       calloutDesc: "Шебер кәсіби құрылғымен Ақтаудың кез келген ықшамауданына келіп, көз алдыңызда өлшеп, барлық сұраққа жауап береді.",
       btnBookTest: "Тегін өлшеуге жазылу",
-      tagCatalog: "02 / ҮЛГІЛЕР ҚАТАРЫ",
+      tagCatalog: "Үлгілер қатары",
       titleCatalog: "Түркия <em class=\"serif-em\">бөлшектерімен</em> жасалған жүйелер",
       descCatalog: "Әр жүйе Ақтау суына арнайы жиналған: берік тағамдық колбалар қысымға төзімді, ал мембраналар ластанудың 99.8%-ын ұстайды.",
       tabAll: "Барлық үлгілер",
@@ -375,16 +376,16 @@ document.addEventListener('DOMContentLoaded', () => {
       btnGetConsult: "Есептеуді алу",
       giftNoteTitle: "Бағаға толық жиынтық пен орнату кіреді:",
       giftNoteDesc: "хромдалған шүмек, жинақтаушы бак, түпнұсқа түркиялық картридждер, John Guest фитингтері және Ақтауда шебердің ұқыпты орнатуы.",
-      tagTech: "03 / ТАЗАРТУ АНАТОМИЯСЫ",
+      tagTech: "Тазарту қалай жұмыс істейді",
       titleTech: "480 ppm су 6 сатыда <em class=\"serif-em\">18 ppm-ге</em> қалай айналады",
       descTech: "Төмендегі сатыларды басып, су тамшысының тот басқан құбырдан мөлдір бұлақ дәміне дейінгі жолын көріңіз.",
       stagePrev: "Артқа",
       stageNext: "Келесі саты",
       inspPpmLabel: "Шығардағы көрсеткіш",
-      safeMaterialsEyebrow: "СЕРТИФИКАТТАУ ЖӘНЕ МАТЕРИАЛДАР",
+      safeMaterialsEyebrow: "Сертификаттау және материалдар",
       safeMaterialsTitle: "BPA-сыз бастапқы тағамдық пластик және қысымнан қорғаныс",
       safeMaterialsDesc: "Барлық Abyroy колбалары бисфенол-А қоспасыз тағамдық полипропиленнен құйылады. Қос тығыздағышты John Guest фитингтері Ақтаудағы су қысымының ауытқуына төзімді.",
-      tagCalc: "04 / ҮНЕМДЕУ КАЛЬКУЛЯТОРЫ",
+      tagCalc: "Үнемдеу калькуляторы",
       titleCalc: "Бір жылда қанша қаражат пен <em class=\"serif-em\">тонна суды</em> үнемдейсіз",
       descCalc: "3 қарапайым сұраққа жауап беріңіз — біз сізге лайық үлгіні таңдап, 19 литрлік сумен салыстырғандағы нақты үнемді есептеп береміз.",
       q1Title: "Сүзгіні қайда орнатқыңыз келеді?",
@@ -408,7 +409,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tickMin: "2 дана (мин)",
       tickMid: "15 дана",
       tickMax: "30 дана (макс)",
-      resBadge: "ҰСЫНЫЛАТЫН ЖҮЙЕ",
+      resBadge: "Ұсынылатын жүйе",
       yearlySavingsTitle: "Алғашқы жылдағы таза үнем",
       savingsFormula: "Тасымалды суға жылына шамамен <span id=\"currentSpent\">144 000 ₸</span> кетеді. Сүзгі <span id=\"paybackMonths\">6.5 айда</span> өзін ақтайды!",
       cbBottles: "Тасымалды бөтелке (1 жыл)",
@@ -418,7 +419,7 @@ document.addEventListener('DOMContentLoaded', () => {
       perk3: "Ақтауда тегін жеткізу және 45 минутта орнату",
       perk4: "Бүгін өтінім қалдырсаңыз 10% жеңілдік",
       btnClaimDiscount: "10% жеңілдікті бекітіп, тапсырыс беру",
-      tagService: "05 / ОРНАТУДАН КЕЙІНГІ ҚАМҚОРЛЫҚ",
+      tagService: "Орнатудан кейінгі сервис",
       titleService: "Картридж ауыстыру уақытын <em class=\"serif-em\">біз бақылаймыз</em>",
       descService: "Күндерді есте сақтаудың қажеті жоқ. Ақтаудағы әр үйдің жеке сервистік картасын жүргізіп, мерзімі келгенде алдын ала хабарласамыз.",
       masterQuote: "«Бахиламен келеміз, орнатуға дейін және кейін TDS-ті көз алдыңызда өлшейміз, асүйді тап-таза қалдырамыз.»",
@@ -431,7 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
       s3Title: "Колбаларды тегін санитарлық жуу",
       s3Desc: "Әр картридж ауыстырғанда шебер колбаларды зарарсыздандырып, бак қысымын тексереді.",
       btnOrderService: "Шеберді шақыру / Картридж ауыстыру",
-      tagWhy: "06 / ЖҰМЫС ҚАҒИДАЛАРЫ",
+      tagWhy: "Неге бізді таңдайды",
       titleWhy: "Ақтау неге <em class=\"serif-em\">Abyroy Filter</em> таңдайды",
       whyLead: "Жасырын төлемсіз, арзан көшірмесіз және сатудан кейін жоғалып кетпейтін адал қызмет.",
       why1Title: "5 жыл ресми кепілдік",
@@ -446,7 +447,7 @@ document.addEventListener('DOMContentLoaded', () => {
       why5Desc: "Орнатуға дейін және бірден кейін суды өлшеп, нақты көрсеткішті көрсетеміз.",
       why6Title: "15 мкр-дағы кеңсе мен қойма",
       why6Desc: "Барлық түпнұсқа картридждер мен бөлшектер «Оазис» ТК қоймасында әрдайым бар.",
-      tagReviews: "07 / АҚТАУ ТҰРҒЫНДАРЫНЫҢ ПІКІРІ",
+      tagReviews: "Ақтау тұрғындарының пікірі",
       titleReviews: "Қақты ұмытқан <em class=\"serif-em\">отбасылар</em> оқиғасы",
       descReviews: "Маңғыстау бойынша 4 800-ден астам пәтер мен үй өз таза суына көшті.",
       rev1Loc: "Ақтау қ. · 14 мкр",
@@ -458,8 +459,9 @@ document.addEventListener('DOMContentLoaded', () => {
       rev3Loc: "Ақтау · Green Park ТК",
       rev3: "«Жабық корпустағы смарт сүзгіні алдым. Өте жинақы көрінеді, экранында судың тазалығын көрсетіп тұрады. Кранның суы 470 ppm болған, сүзгіден кейін 16 ppm болды. Айырмашылығы жер мен көктей.»",
       rev3Tag: "Abyroy Smart Digital 7 Box",
+      igFollowTitle: "Біздің Instagram",
       igFollowSub: "Ақтаудағы нақты орнату видеолары, TDS-өлшеулер және клиенттеріміздің шынайы пікірлері.",
-      tagFaq: "08 / СҰРАҚ-ЖАУАП",
+      tagFaq: "Сұрақ-жауап",
       titleFaq: "Орнату алдындағы <em class=\"serif-em\">жиі сұрақтар</em>",
       faqLead: "Сұрағыңыз тізімде болмаса — WhatsApp-қа жазыңыз, инженер бірнеше минутта жауап береді.",
       faqAskBtn: "Инженерге сұрақ қою",
@@ -473,7 +475,7 @@ document.addEventListener('DOMContentLoaded', () => {
       faq4A: "Өте оңай: орнатып, суды тексерген соң шебер Kaspi қосымшасына шот жібереді. 3, 6 немесе 12 айды алғашқы жарнасыз және артық төлемсіз таңдайсыз.",
       faq5Q: "Кері осмос барлық пайдалы минералдарды жойып жібермей ме?",
       faq5A: "Мембрана суды молекулалық деңгейге дейін тазартады. Сондықтан Abyroy жүйелерінде суды кальций, магний және калий иондарымен байытатын 6-блок — био-минерализатор бар.",
-      tagContacts: "09 / ШОУРУМ ЖӘНЕ ӨТІНІМ",
+      tagContacts: "Дүкен және өтінім",
       titleContacts: "Судың дәмін <em class=\"serif-em\">өзіңіз</em> көріп кетіңіз",
       descContacts: "Тазартылған судан дәм татқызамыз, жүйелерді көрсетеміз және асүйіңізге сай үлгіні бірге таңдаймыз.",
       addrLabel: "Шоурум мекенжайы",
@@ -486,7 +488,7 @@ document.addEventListener('DOMContentLoaded', () => {
       chipSales: "Сату бөлімі",
       chatWhatsApp: "WhatsApp-қа жазу",
       btnRoute: "2GIS-тен бағытты ашу",
-      fastFormTag: "ЖЫЛДАМ БАЙЛАНЫС",
+      fastFormTag: "Онлайн өтінім",
       fastFormTitle: "Онлайн өтінім қалдырыңыз",
       fastFormDesc: "Шебер 10 минут ішінде хабарласып, сұрақтарыңызға жауап береді және 10% жеңілдікті бекітеді.",
       labelName: "Атыңыз",
@@ -497,6 +499,7 @@ document.addEventListener('DOMContentLoaded', () => {
       successTitle: "Өтініміңіз сәтті жіберілді",
       successDesc: "Рақмет! Маманымыз қазір хабарласады. Қаласаңыз тікелей WhatsApp чатын аша аласыз.",
       openWhatsApp: "WhatsApp-ты ашу",
+      footerRegion: "Ақтау және Маңғыстау",
       footerDesc: "Ақтау қаласы мен Маңғыстау облысында тұрмыстық және коммерциялық су сүзгілерін ресми сату, орнату және сервистік қызмет көрсету.",
       fNavTitle: "Бөлімдер",
       fModelsTitle: "Тазарту жүйелері",
@@ -506,11 +509,14 @@ document.addEventListener('DOMContentLoaded', () => {
       footerHours: "Күн сайын 09:00 — 20:00",
       footerCopy: "© 2026 Abyroy Filter Company (Абырой фильтр Актау). Барлық құқықтар қорғалған.",
       footerCredit: "Ақтау мен Маңғыстау үйлеріндегі таза су",
+      mTestKicker: "Ақтау бойынша тегін бару",
       mTestTitle: "Үйіңізде суды тегін TDS-талдау",
       mTestSub: "Шебер калибрленген тестермен келіп, судың кермектігін өлшейді және міндеттемесіз кеңес береді.",
       btnSubmitTest: "Тегін келуге жазылу",
+      mOrderKicker: "Тапсырыс рәсімдеу",
       labelPayment: "Төлем түрі",
       btnConfirmOrder: "Тапсырысты растау",
+      mServiceKicker: "Ақтаудағы сервистік қызмет",
       mServiceTitle: "Шеберді шақыру және картридж ауыстыру",
       mServiceSub: "15 мкр қоймасында кез келген кері осмос жүйелеріне арналған түпнұсқа картридждер бар.",
       labelServiceType: "Қандай қызмет қажет?",
@@ -532,37 +538,27 @@ document.addEventListener('DOMContentLoaded', () => {
   let selectedDistrictName = '1–15 мкр';
 
   /* ==========================================================================
-     2. REAL-TIME AKTAU MASTER SLOT (UTC+5 HONEST SCHEDULE)
+     2. BILINGUAL EDITORIAL MARQUEE
      ========================================================================== */
-  function updateLiveAktauSlot() {
-    const el = document.getElementById('liveMasterSlot');
-    if (!el) return;
-    const nowUtc = new Date();
-    const aktauHour = (nowUtc.getUTCHours() + 5) % 24;
-    const isWorkingHours = aktauHour >= 9 && aktauHour < 19;
-    const dict = translations[currentLang] || translations.ru;
-    el.textContent = isWorkingHours ? dict.utilitySlot : dict.utilitySlotEvening;
-  }
-
   function updateMarqueeLanguage() {
     const track = document.getElementById('marqueeTrack');
     if (!track) return;
     const items = currentLang === 'kz'
       ? [
-          'АҚТАУ · 15 МКР, «ОАЗИС» ТК',
-          'МАҢҒЫСТАУДА 4 800+ ОТБАСЫ',
-          '5 ЖЫЛ ЗАУЫТТЫҚ КЕПІЛДІК',
-          'KASPI БӨЛІП ТӨЛЕУ 0-0-12',
-          '45 МИНУТТА ШАҢСЫЗ ОРНАТУ',
-          'ҮЙДЕ ТЕГІН TDS-ӨЛШЕУ'
+          'Ақтау · 15 мкр, «Оазис» ТК',
+          'Маңғыстауда 4 800+ отбасы',
+          '5 жыл зауыттық кепілдік',
+          'Kaspi бөліп төлеу 0-0-12',
+          '45 минутта шаңсыз орнату',
+          'Үйде тегін TDS-өлшеу'
         ]
       : [
-          'АКТАУ · 15 МКР, ЖК «ОАЗИС»',
-          '4 800+ СЕМЕЙ В МАНГИСТАУ',
-          'ЗАВОДСКАЯ ГАРАНТИЯ 5 ЛЕТ',
-          'KASPI РАССРОЧКА 0-0-12',
-          'МОНТАЖ ЗА 45 МИНУТ БЕЗ ПЫЛИ',
-          'БЕСПЛАТНЫЙ TDS-ЗАМЕР НА ДОМУ'
+          'Актау · 15 мкр, ЖК «Оазис»',
+          '4 800+ семей в Мангистау',
+          'Заводская гарантия 5 лет',
+          'Kaspi рассрочка 0-0-12',
+          'Монтаж за 45 минут без пыли',
+          'Бесплатный TDS-замер на дому'
         ];
     const html = items.map(t => `<span>${t}</span><span class="m-dot"></span>`).join('');
     track.innerHTML = html + html;
@@ -607,7 +603,6 @@ document.addEventListener('DOMContentLoaded', () => {
       el.textContent = target.toLocaleString('ru-RU') + suffix;
     });
 
-    updateLiveAktauSlot();
     updateMarqueeLanguage();
     updateTdsReadout(targetPpm);
     renderStageInspector(activeStageIdx);
@@ -1239,7 +1234,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const bar = document.getElementById('inspPurityBar');
     const removed = document.getElementById('inspRemoved');
 
-    if (badge) badge.textContent = isKz ? `САТЫ 0${activeStageIdx + 1} / 06` : `СТУПЕНЬ 0${activeStageIdx + 1} / 06`;
+    if (badge) badge.textContent = isKz ? `Саты ${activeStageIdx + 1} / 6` : `Ступень ${activeStageIdx + 1} из 6`;
     if (pore) pore.textContent = isKz ? st.poreKz : st.poreRu;
     if (title) title.textContent = isKz ? st.titleKz : st.titleRu;
     if (desc) desc.textContent = isKz ? st.descKz : st.descRu;
